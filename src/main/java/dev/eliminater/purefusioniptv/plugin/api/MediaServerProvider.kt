@@ -253,7 +253,13 @@ data class MediaServerRecording(
 )
 
 /**
- * Movie from media server
+ * Movie from media server.
+ *
+ * API 6 catalog properties live outside the primary constructor to preserve the published
+ * constructor, component and copy JVM signatures used by API 3–5 plugins. Populate these
+ * supplemental properties before emitting an item. Generated copy/equality still operate on
+ * the original primary values; when copying an enriched item, transfer its catalog properties
+ * explicitly. The host codec transports them independently.
  */
 data class MediaServerMovie(
     val id: String,
@@ -266,10 +272,18 @@ data class MediaServerMovie(
     val genres: List<String>,
     val rating: Float?,
     val communityRating: Float?
-)
+) {
+    /** API 6: stable server-scoped library identity; null for legacy/unspecified catalogs. */
+    var libraryId: String? = null
+    /** API 6: server-provided display name, separate from genres and item identity. */
+    var libraryName: String? = null
+    /** API 6: actual actor names, never genres or library labels. */
+    var cast: List<String> = emptyList()
+}
 
 /**
- * TV show from media server
+ * TV show from media server. API 6 catalog properties follow the same binary-compatible
+ * supplemental-property and copy rules as [MediaServerMovie].
  */
 data class MediaServerTVShow(
     val id: String,
@@ -282,7 +296,14 @@ data class MediaServerTVShow(
     val rating: Float?,
     val seasonCount: Int,
     val episodeCount: Int
-)
+) {
+    /** API 6: stable server-scoped library identity; null for legacy/unspecified catalogs. */
+    var libraryId: String? = null
+    /** API 6: server-provided display name, separate from genres and item identity. */
+    var libraryName: String? = null
+    /** API 6: actual actor names, never genres or library labels. */
+    var cast: List<String> = emptyList()
+}
 
 /**
  * TV show episode from media server
