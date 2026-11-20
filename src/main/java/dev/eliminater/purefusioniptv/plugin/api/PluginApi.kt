@@ -49,8 +49,9 @@ object PluginApi {
      * resource ID properties became package-relative asset paths. The host owns the UI launch.
      *
      * **Level 4** adds the isolated DVR provider contract. Level 3 entry points remain compatible.
+     * **Level 5** adds the consented isolated Playlist Customization contract. Levels 3/4 remain compatible.
      */
-    const val CURRENT: Int = 4
+    const val CURRENT: Int = 5
 
     /**
      * The oldest plugin-declared level this host still accepts.

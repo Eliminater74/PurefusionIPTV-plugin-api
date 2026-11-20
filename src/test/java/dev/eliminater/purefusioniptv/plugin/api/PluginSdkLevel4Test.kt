@@ -7,10 +7,10 @@ import org.junit.Test
 
 class PluginSdkLevel4Test {
     @Test fun `SDK exposes its version and supported range`() {
-        assertEquals("1.1.0", PluginSdk.version)
-        assertEquals(4, PluginSdk.currentApi)
+        assertEquals("1.2.0", PluginSdk.version)
+        assertEquals(5, PluginSdk.currentApi)
         assertEquals(3, PluginSdk.minSupportedApi)
-        assertEquals(3..4, PluginSdk.supportedApiRange)
+        assertEquals(3..5, PluginSdk.supportedApiRange)
     }
 
     @Test fun `level 4 adds to the compatibility window`() {

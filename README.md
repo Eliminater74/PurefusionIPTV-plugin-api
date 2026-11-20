@@ -7,11 +7,11 @@ Build Android TV plugins independently of the PureFusionIPTV application. This o
 
 | Contract | Current requirement |
 | --- | --- |
-| Plugin API | SDK **1.1.0** declares `CURRENT = 4` and `MIN_SUPPORTED = 3`. The currently pinned Core uses API 3. |
+| Plugin API | SDK **1.2.0** declares `CURRENT = 5` and `MIN_SUPPORTED = 3`. API 5 requires the corresponding development Core host; source changes are not a published release. |
 | Android | The SDK library has `minSdk = 25`. Isolated execution and the starter require Android 8.0 / API **26+**. |
 | Build tools | JDK 17 or a later JDK supported by the Gradle 9.4.1 wrapper, Android Platform 36 and Build Tools 36.0.0. The starter also uses Node 24 for its listing tools. |
 | SDK revision | Pin a public source revision containing `template/` and the required sandbox interfaces. The [v1.0.2 source release](https://github.com/Eliminater74/PurefusionIPTV-plugin-api/releases/tag/v1.0.2) predates the starter and sandbox extensions. |
-| Gradle dependency | `dev.eliminater.purefusioniptv:plugin-api:1.1.0` is the SDK build coordinate. The examples use pinned source through `includeBuild`. |
+| Gradle dependency | `dev.eliminater.purefusioniptv:plugin-api:1.2.0` is the SDK build coordinate. The examples use pinned source through `includeBuild`. |
 
 ## Quick start
 
@@ -56,3 +56,7 @@ The SDK is licensed under [Apache 2.0](LICENSE).
 ## Developer reference
 
 [Plugin Author Guide](docs/PLUGIN_AUTHOR_GUIDE.md) · [Capabilities](template/docs/CAPABILITIES.md) · [Troubleshooting](template/docs/TROUBLESHOOTING.md) · [Wiki page index](docs/wiki/README.md) · [GitHub Wiki](https://github.com/Eliminater74/PurefusionIPTV-plugin-api/wiki) (after publication)
+
+## API 5 playlist customization
+
+The dedicated [playlist editing contract](docs/PLAYLIST_CUSTOMIZATION_API_5.md) defines bounded, consented customization exchange for isolated plugins. API 3/4 compatibility is retained; editing requires API 5 and its explicit signed capability. It does not extend read-only catalog access into writes.
