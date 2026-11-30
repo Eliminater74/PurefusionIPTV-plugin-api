@@ -49,11 +49,12 @@ object PluginApi {
      * resource ID properties became package-relative asset paths. The host owns the UI launch.
      *
      * **Level 4** adds the isolated DVR provider contract. Level 3 entry points remain compatible.
+     * **Level 5** adds the consented isolated Playlist Customization contract. Levels 3/4 remain compatible.
      * **Level 6** adds optional media-library identity/name and actual cast metadata.
      * Existing media constructors and generated copy signatures remain unchanged.
-     * **Level 5** adds the consented isolated Playlist Customization contract. Levels 3/4 remain compatible.
+     * **Level 7** adds consented discovery of Core Movies and Shows on an isolated surface.
      */
-    const val CURRENT: Int = 6
+    const val CURRENT: Int = 7
 
     /**
      * The oldest plugin-declared level this host still accepts.

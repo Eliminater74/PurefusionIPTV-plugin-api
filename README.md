@@ -7,11 +7,11 @@ Build Android TV plugins independently of the PureFusionIPTV application. This o
 
 | Contract | Current requirement |
 | --- | --- |
-| Plugin API | SDK **1.3.0** declares `CURRENT = 6` and `MIN_SUPPORTED = 3`. API 6 catalog metadata requires the corresponding development Core host; source changes are not a published release. |
+| Plugin API | SDK **1.4.0** declares `CURRENT = 7` and `MIN_SUPPORTED = 3`. API 7 adds consented, isolated on-demand discovery and requires a Core host with API 7. |
 | Android | The SDK library has `minSdk = 25`. Isolated execution and the starter require Android 8.0 / API **26+**. |
 | Build tools | JDK 17 or a later JDK supported by the Gradle 9.4.1 wrapper, Android Platform 36 and Build Tools 36.0.0. The starter also uses Node 24 for its listing tools. |
 | SDK revision | Pin a public source revision containing `template/` and the required sandbox interfaces. The [v1.0.2 source release](https://github.com/Eliminater74/PurefusionIPTV-plugin-api/releases/tag/v1.0.2) predates the starter and sandbox extensions. |
-| Gradle dependency | `dev.eliminater.purefusioniptv:plugin-api:1.3.0` is the SDK build coordinate. The examples use pinned source through `includeBuild`. |
+| Gradle dependency | `dev.eliminater.purefusioniptv:plugin-api:1.4.0` is the SDK build coordinate. The examples use pinned source through `includeBuild`. |
 
 ## Quick start
 
