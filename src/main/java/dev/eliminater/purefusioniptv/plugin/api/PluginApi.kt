@@ -53,8 +53,10 @@ object PluginApi {
      * **Level 6** adds optional media-library identity/name and actual cast metadata.
      * Existing media constructors and generated copy signatures remain unchanged.
      * **Level 7** adds consented discovery of Core Movies and Shows on an isolated surface.
+     * **Level 8** adds the consented isolated channel-artwork contract (`pf.artwork.v1`,
+     * [SandboxArtworkPluginV1] / [SandboxArtworkHostV1]). Levels 3–7 remain compatible.
      */
-    const val CURRENT: Int = 7
+    const val CURRENT: Int = 8
 
     /**
      * The oldest plugin-declared level this host still accepts.

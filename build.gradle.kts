@@ -10,7 +10,7 @@ plugins {
 }
 
 group = "dev.eliminater.purefusioniptv"
-version = "1.4.0"
+version = "1.5.0"
 
 android {
     namespace = "dev.eliminater.purefusioniptv.plugin.api"
